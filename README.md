@@ -1,34 +1,31 @@
 # Bakhtiyor Parpiboev
 
-Software Engineering student at Kookmin University in Seoul, South Korea, and a Global Korea Scholarship (GKS) scholar.
+I’m a Software Engineering student at Kookmin University in Seoul and a Global Korea Scholarship (GKS) scholar. I build full-stack applications, from an Uzbek-language coding platform to tools that use AI to generate and revise websites.
 
-My interests include full-stack web development, backend systems, and database design. I am developing my skills through coursework and personal projects, with a focus on building useful applications and strengthening my software engineering fundamentals.
+In 2026, my team won first place at the Kookmin AI Builder Challenge.
 
-## Technical Skills
+## Selected projects
 
-| Area | Technologies |
+| Project | What I built |
 | --- | --- |
-| Frontend | HTML, CSS, JavaScript, React, Next.js |
-| Backend | Express, Java |
-| Programming | Python, C++ |
-| Databases | SQL, PostgreSQL |
-| Hardware and prototyping | Arduino, Raspberry Pi |
+| [Men Dasturchi Bo‘laman](https://github.com/BakhtiyorParpiboev/mdb_academy) | A place to learn programming in Uzbek. Learners can work through interactive lessons, run code in the browser, and ask a Gemini-powered assistant about their code. |
+| [Full-Stack AI Website Builder](https://github.com/BakhtiyorParpiboev/Full-stackAIwebsiteBuilder) | Users describe a website, preview the result, and request changes. The app keeps a version history so they can restore an earlier design before publishing. |
+| [AI Trading Agent](https://github.com/BakhtiyorParpiboev/ai-trading-agent) | A forex research tool that checks cTrader quotes and candles before each scan. A Django journal connects each proposal to its supporting evidence and the trader’s decision. |
+| [Developer portfolio](https://github.com/BakhtiyorParpiboev/dev-website) | A React and TypeScript portfolio with an editor I use to publish projects and articles. The frontend and Express API share an OpenAPI contract, and GitHub Actions runs the tests. |
 
-## Current Focus
+## Current focus
 
-- Developing full-stack applications with React, Next.js, Express, and PostgreSQL.
-- Deepening my understanding of Java and the Spring Framework.
-- Strengthening my C++ programming and problem-solving skills.
+I’m working toward a full-stack AI engineering role. I’m especially interested in how to make AI features reliable. In my trading project, for example, I use deterministic checks to decide whether market data is fresh enough for analysis.
 
-## Education
+## Tools I use
 
-**Kookmin University** — Software Engineering  
-Seoul, South Korea  
-Global Korea Scholarship (GKS)
+- **Frontend** · React, Next.js, TypeScript, JavaScript, HTML, CSS
+- **Backend and data** · Node.js, Express, Python, Django, PostgreSQL, Prisma, Firebase
+- **AI integrations** · OpenAI API, Gemini API
+- **Coursework and prototyping** · Java, C++, Arduino, Raspberry Pi
 
 ## Contact
 
 I welcome opportunities to collaborate on software projects and learn from other developers.
 
-- [LinkedIn](https://www.linkedin.com/in/bakhtiyor-parpiboev-2b4849326/)
-- [Email](mailto:bakhtiyor@kookmin.ac.kr)
+[LinkedIn](https://www.linkedin.com/in/bakhtiyor-parpiboev-2b4849326/) · [Email](mailto:bakhtiyor@kookmin.ac.kr)
