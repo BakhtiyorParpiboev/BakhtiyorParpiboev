@@ -21,7 +21,8 @@ I’m working toward a full-stack AI engineering role. I’m especially interest
 
 - **Frontend** · React, Next.js, TypeScript, JavaScript, HTML, CSS
 - **Backend and data** · Node.js, Express, Python, Django, PostgreSQL, Prisma, Firebase
-- **AI integrations** · OpenAI API, Gemini API
+- **AI integrations** · OpenAI API, Gemini API, Nvidia Nemotron
+- **LLM use cases** · Codex, Claude Code, Kiro, 
 - **Coursework and prototyping** · Java, C++, Arduino, Raspberry Pi
 
 ## Contact
